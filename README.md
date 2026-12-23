@@ -5,16 +5,8 @@
   <strong>Rawat tanaman lebih teratur, pantau perkembangannya dengan mudah.</strong>
 </p>
 
-
-<div align="center">
-
-![Android](https://img.shields.io/badge/ANDROID-183D2B?style=flat-square&logo=android&logoColor=E8E3D3)
-![Kotlin](https://img.shields.io/badge/KOTLIN-183D2B?style=flat-square&logo=kotlin&logoColor=E8E3D3)
-![Jetpack Compose](https://img.shields.io/badge/JETPACK_COMPOSE-426B50?style=flat-square&logo=jetpackcompose&logoColor=FFFFFF)
-![Room](https://img.shields.io/badge/ROOM_DATABASE-718B70?style=flat-square)
-
-</div>
-
+<p align="center">
+  <img src="./PlantCare_ Grow Better, Care Smarter.png" alt="PlantCare Botanical Banner" width="100%">
 </p>
 
 ---

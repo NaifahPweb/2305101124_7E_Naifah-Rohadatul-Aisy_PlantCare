@@ -5,11 +5,16 @@
   <strong>Rawat tanaman lebih teratur, pantau perkembangannya dengan mudah.</strong>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-Room-6B8E23?style=for-the-badge" />
+
+<div align="center">
+
+![Android](https://img.shields.io/badge/ANDROID-183D2B?style=flat-square&logo=android&logoColor=E8E3D3)
+![Kotlin](https://img.shields.io/badge/KOTLIN-183D2B?style=flat-square&logo=kotlin&logoColor=E8E3D3)
+![Jetpack Compose](https://img.shields.io/badge/JETPACK_COMPOSE-426B50?style=flat-square&logo=jetpackcompose&logoColor=FFFFFF)
+![Room](https://img.shields.io/badge/ROOM_DATABASE-718B70?style=flat-square)
+
+</div>
+
 </p>
 
 ---

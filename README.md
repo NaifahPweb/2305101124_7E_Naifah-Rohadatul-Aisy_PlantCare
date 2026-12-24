@@ -31,15 +31,66 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 
 ## 🖼️ Preview Aplikasi
 
-> Screenshot aplikasi akan ditambahkan pada bagian ini.
+<h2 align="center">🌿 Preview Aplikasi PlantCare</h2>
 
-| Beranda | Data Tanaman |
-|---|---|
-| *Tambahkan screenshot beranda di sini* | *Tambahkan screenshot tanaman di sini* |
+<p align="center">
+  Tampilan aplikasi PlantCare secara langsung dari perangkat Android.
+</p>
 
-| Monitoring | Perawatan |
-|---|---|
-| *Tambahkan screenshot monitoring di sini* | *Tambahkan screenshot perawatan di sini* |
+<table>
+  <tr>
+    <td align="center">
+      <b>Beranda</b><br>
+      <img src="Screenshots/beranda.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Tanaman</b><br>
+      <img src="Screenshots/tanaman.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Tambah Tanaman</b><br>
+      <img src="Screenshots/form%20tambah%20tanaman.jpeg" width="200">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Pantau</b><br>
+      <img src="Screenshots/pantau-riwayat.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Form Pemantauan</b><br>
+      <img src="Screenshots/pantau-form.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Detail Pemantauan</b><br>
+      <img src="Screenshots/pantau-riwayat-detail.jpeg" width="200">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Foto Tanaman</b><br>
+      <img src="Screenshots/foto.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Riwayat Foto</b><br>
+      <img src="Screenshots/foto-riwayat-detail.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Perawatan</b><br>
+      <img src="Screenshots/rawat.jpeg" width="200">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Form Penjadwalan</b><br>
+      <img src="Screenshots/form%20penjadwalan.jpeg" width="200">
+    </td>
+    <td align="center">
+      <b>Profil</b><br>
+      <img src="Screenshots/profil.jpeg" width="200">
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Teknologi yang Digunakan
 

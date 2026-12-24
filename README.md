@@ -17,7 +17,7 @@
 
 Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, dokumentasi foto, serta pengingat jadwal perawatan. PlantCare dikembangkan untuk mendukung kegiatan perawatan tanaman rumah agar lebih terorganisir.
 
-## ✨ Fitur Utama
+<h2 align="center">Fitur Utama</h2>
 
 | Fitur | Deskripsi |
 |---|---|
@@ -29,7 +29,6 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 | 🔔 Pengingat | Mengatur pengingat jadwal perawatan tanaman. |
 | 💡 Saran Perawatan | Memberikan saran berdasarkan aturan sederhana sesuai kondisi tanaman. |
 
-## 🖼️ Preview Aplikasi
 
 <h2 align="center">🌿 Preview Aplikasi PlantCare</h2>
 

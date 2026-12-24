@@ -99,7 +99,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
   </tr>
 </table>
 
-##  Teknologi yang Digunakan
+##  ───〔Teknologi yang Digunakan〕───
 
 - **Kotlin** — bahasa pemrograman.
 - **Jetpack Compose** — membangun antarmuka pengguna.
@@ -107,7 +107,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 - **Room Database** — penyimpanan data lokal.
 - **Android Studio** — lingkungan pengembangan aplikasi.
 
-## 📱 Informasi Aplikasi
+## ───── Informasi Aplikasi─────
 
 | Keterangan | Detail |
 |---|---|
@@ -118,7 +118,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 | Penyimpanan Data | Room Database |
 | Minimum Android | Android 7.0 (API 24) |
 
-## 🚀 Cara Menjalankan
+## 『 Cara Menjalankan 』
 
 1. Clone repository ini:
    ```bash
@@ -129,7 +129,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 4. Hubungkan perangkat Android atau jalankan emulator.
 5. Klik **Run** untuk menjalankan aplikasi.
 
-## 👩‍💻 Pengembang
+## ╭──༶ Pengembang ༶──╮
 
 **Naifah Rohadatul Aisy-2305101124/7E**
 

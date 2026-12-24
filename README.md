@@ -1,4 +1,4 @@
-# 🌿 PlantCare
+# 🌿 PlantCare 🌿
 ### Aplikasi Monitoring dan Perawatan Tanaman Berbasis Android
 
 <p align="center">
@@ -17,7 +17,15 @@
 
 Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, dokumentasi foto, serta pengingat jadwal perawatan. PlantCare dikembangkan untuk mendukung kegiatan perawatan tanaman rumah agar lebih terorganisir.
 
-<h2 align="center">Fitur Utama</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white">
+  <img src="https://img.shields.io/badge/Room%20Database-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white">
+</p>
+
+<h2 align="center">꧁Fitur Utama꧂</h2>
 
 | Fitur | Deskripsi |
 |---|---|
@@ -91,7 +99,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
   </tr>
 </table>
 
-## 🛠️ Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
 - **Kotlin** — bahasa pemrograman.
 - **Jetpack Compose** — membangun antarmuka pengguna.
@@ -123,7 +131,7 @@ Aplikasi ini menyediakan pencatatan data tanaman, pemantauan kondisi tanaman, do
 
 ## 👩‍💻 Pengembang
 
-**Naifah Rohadatul Aisy**
+**Naifah Rohadatul Aisy-2305101124/7E**
 
 Mahasiswa Teknik Informatika  
 Project Mata Kuliah Pemrograman Bergerak
